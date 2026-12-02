@@ -21,3 +21,5 @@ Use AEKB on demand during engineering work only; no permanent project-instructio
 | Cross-project reuse | [References](01-Indexes/Project_Reference_Index.tsv), [contributing](CONTRIBUTING.md) |
 
 First contribution: OpenAI ChatGPT; one newly executed public synthetic probe and bounded historical summaries. Historical private evidence is not publicly replayable proof. No confirmed Claude execution yet. Database options are candidates, not tested benchmarks. Contributions by OpenAI and Claude are equally welcome; submit branches/forks and PRs. Public reading does not grant write access. Preserve contrary results and distinguish contributor roles and evidence levels. No private data, links, credentials, or logs.
+
+Scheduled-workflow contribution: [patterns](20-Architecture/Scheduled_Workflow_Patterns.md), [qualification cases](50-Testing/Test_Cases/Scheduled_Workflow_Cases.md), [historical observations](60-Verification_Evidence/Scheduled_Workflow_Observations.md), and [lessons](80-Lessons_Learned/Scheduled_Workflow_Lessons.md). Historical Claude observations are reported, not independently confirmed.

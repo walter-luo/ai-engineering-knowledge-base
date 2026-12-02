@@ -3,3 +3,6 @@ ARCH-001	Interactive AI + file store + offline helper	PROPOSED_PATTERN	Low opera
 ARCH-002	Immutable candidate and gated publication	PROPOSED_PATTERN	Provenance and recovery	EV-005	No presumed cross-file transaction or independent anchor
 ARCH-003	Separate engineering executor and runtime	PROPOSED_PATTERN	Reproducible execution without runtime coupling	EV-001;EV-004	Dev tests do not prove actual runtime
 ARCH-004	Multi-AI evidence via Git PR	PROPOSED_PATTERN	Preserve review history and attribution	EV-005;EV-006	Review is not execution; actual access required
+ARCH-005	Capability-partitioned scheduled intake and interactive write-back	PROPOSED_PATTERN	Low operations; mode-specific permissions; durable output	EV-007;EV-008	No universal scheduled write restriction; no atomicity
+ARCH-006	Completed-point ingestion and two-layer deduplication	PROPOSED_PATTERN	Gap-free resume; replay; multiple sources	EV-008	Concurrency and collision behavior untested
+ARCH-007	Independent observer and layered acceptance	PROPOSED_PATTERN	Platform completion differs from business completion	EV-008;EV-009	Report-only observer cannot resume; deterministic control unqualified

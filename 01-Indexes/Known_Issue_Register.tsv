@@ -7,3 +7,7 @@ ISSUE-005	Full machine transfer unknown	OPEN	TC-010	Prove both directions
 ISSUE-006	AI attribution by filename	OPEN_POLICY	EV-006	Require declared role and evidence
 ISSUE-007	Regression gaps	OPEN_POLICY	RUN-011	Independent negative cases
 ISSUE-008	Startup warning	OPEN	RUN-001	Capture stderr and assess qualification
+ISSUE-009	Scheduled completion without business completion	OPEN	RUN-019;RUN-020	Durable phase evidence; qualify actual recovery
+ISSUE-010	Discovery-only task and unverified write parity	OPEN	RUN-016;RUN-018	Use actual isolated action and readback by mode
+ISSUE-011	Deferred write-back and row update not qualified	OPEN	TC-013;TC-018	Track pending work; test authorization and readback
+ISSUE-012	Observer cannot recover nonterminal workflow	OPEN	EV-009	Evaluate explicit recovery and concurrency controls

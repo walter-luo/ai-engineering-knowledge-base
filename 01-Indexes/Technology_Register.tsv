@@ -1,7 +1,7 @@
 Technology_ID	Technology	Category	Assessment	Evidence_IDs	Scope_And_Limits
 TECH-001	ChatGPT	AI platform	PARTIAL	EV-001;EV-002;EV-003	Bounded local and reported connector capability
 TECH-002	Codex	AI development	REPORTED_ONLY	EV-004;EV-005	Regression reported; no attached cloud executor proved
-TECH-003	Claude / Claude Code	AI platform	NOT_TESTED	NONE	Eligible; no confirmed execution
+TECH-003	Claude / Claude Code	AI platform	REPORTED_ONLY	EV-010	Claude interactive Markdown reported; Claude Code remains untested
 TECH-004	Google Drive	Storage/API	PARTIAL	EV-002;EV-003	Folder, pagination, stored-byte custody reported; complete bridge unknown
 TECH-005	Google Sheets	Structured data	PARTIAL	EV-002;EV-003	Small range and typed cell observations only
 TECH-006	Python	Runtime	PARTIAL	EV-001;EV-004	Local byte processing; OS/version specific
@@ -17,3 +17,5 @@ TECH-015	MongoDB	Database	NOT_TESTED	NONE	Candidate document database
 TECH-016	Google Apps Script	Helper	NOT_TESTED	NONE	Conditional helper; no automatic trigger assumed
 TECH-017	MCP/connectors	Integration	PARTIAL	EV-002;EV-003	Specific historical paths, not protocol-wide guarantee
 TECH-018	SHA-256	Integrity	PARTIAL	EV-001	Known-vector and raw-byte equality; not trusted origin
+TECH-019	ChatGPT scheduled tasks	AI execution mode	PARTIAL	EV-007;EV-009	Reported append and premature termination; no E2E guarantee
+TECH-020	Google Docs	Native document storage	REPORTED_ONLY	EV-007	Interactive create/update reported; scheduled write not demonstrated

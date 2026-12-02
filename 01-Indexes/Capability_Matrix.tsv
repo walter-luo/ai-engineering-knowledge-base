@@ -13,3 +13,12 @@ CAP-011	TECH-004;TECH-006	Drive-helper-Drive	NOT_TESTED	NOT_AVAILABLE	NONE	Actua
 CAP-012	TECH-008	Git commit/readback	PASS_BOUNDED	REPORTED_EXECUTION	RUN-012	No concurrency guarantee
 CAP-013	TECH-003	Claude reproduction	NOT_TESTED	NOT_AVAILABLE	NONE	No confirmed run
 CAP-014	TECH-004;TECH-005	Native multi-file recovery	NOT_TESTED	NOT_AVAILABLE	NONE	No implied atomicity
+CAP-015	TECH-019;TECH-005	Scheduled append	PASS_BOUNDED	REPORTED_EXECUTION	RUN-013	Single row; update unverified
+CAP-016	TECH-019;TECH-005	Scheduled cell update	NOT_TESTED	NOT_AVAILABLE	NONE	No demonstrated cell change
+CAP-017	TECH-001;TECH-020;TECH-004	Ordinary chat document and Markdown write	PASS_BOUNDED	REPORTED_EXECUTION	RUN-014	Specific reported operations; no universal support
+CAP-018	TECH-004;TECH-017	Invalid connector upload reference	FAIL	REPORTED_EXECUTION	RUN-015	Argument path only
+CAP-019	TECH-019;TECH-020;TECH-004	Scheduled document and Markdown writes	NOT_TESTED	REPORTED_EXECUTION	RUN-016	Zero invoked writes; not a provider rejection
+CAP-020	TECH-001;TECH-004	Attachment copy and size	PARTIAL	REPORTED_EXECUTION	RUN-017	Independent byte digest unavailable
+CAP-021	TECH-019	Business completion under scheduled execution	FAIL	REPORTED_EXECUTION	RUN-019;RUN-020	Reported nonterminal outcomes; root cause unknown
+CAP-022	TECH-003;TECH-004	Claude interactive Markdown creation	PASS_BOUNDED	REPORTED_EXECUTION	RUN-021	Historical report only; Claude Code not established
+CAP-023	TECH-019;TECH-001	Write from reply to scheduled chat	NOT_TESTED	NOT_AVAILABLE	NONE	Ordinary chat success not equivalent
