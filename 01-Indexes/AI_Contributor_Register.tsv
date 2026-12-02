@@ -2,5 +2,5 @@ Actor_ID	Vendor	Product	Model	Attribution	Evidence_IDs
 AI-001	OpenAI	ChatGPT	GPT-6.2	Current contributor; earlier declared review	EV-001;EV-005;EV-006
 AI-002	OpenAI	ChatGPT	UNKNOWN	Historical report context	EV-002;EV-003;EV-004
 AI-003	OpenAI	Codex	UNKNOWN	Historical reported executor	EV-005
-AI-004	Anthropic	Claude	UNKNOWN	Eligible; no confirmed run	NONE
+AI-004	Anthropic	Claude	UNKNOWN	Historical reported Claude design and interactive capability; no independently confirmed run	EV-008;EV-010
 AI-005	Anthropic	Claude Code	UNKNOWN	Eligible; no confirmed run	NONE

@@ -8,3 +8,5 @@ AEKB is a public cross-project engineering reference, used only by explicit task
 - Confirm actor and actual product/model where known. A file name, Git author or AI claim does not establish execution. Independent review is not independent execution.
 - Keep documented features, reported execution, actual local/native/end-to-end tests, independent verification and owner acceptance separate. Confirm applicability and freshness before reuse. No product-wide guarantee from a bounded result.
 - Verify licensing and release rights. Only authorized material may be distributed under Apache-2.0.
+
+- Knowledge records identify source project and experience-origin platform. Retain the real non-sensitive project/product base name for public and private projects; replace confidential identifying name components with stable pseudonyms. Keep alias mappings outside AEKB. Experience origin is separate from contribution authorship. Do not infer joint experience or authorize new source-project access or configuration changes.

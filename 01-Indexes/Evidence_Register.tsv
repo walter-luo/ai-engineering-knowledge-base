@@ -1,7 +1,11 @@
-Evidence_ID	Class	Visibility	Public_Reference	Date	Attribution	Limits
-EV-001	LOCAL_EXECUTED	PUBLIC_REPLAYABLE	60-Verification_Evidence/EV-001_Local_Probe.json	2026-12-02	AI-001	Actual exit/output, public code; startup stderr summarized
-EV-002	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	UNKNOWN	AI-002 context; individual actors UNKNOWN	Sanitized summary; no raw source
-EV-003	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-11-30	AI-002 and human (reported)	No raw HTTP or public replay
-EV-004	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-12-02	AI-002 (reported)	Preflight only
-EV-005	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-11-28;2026-11-30	AI-001;AI-003 (reported)	No public historical replay
-EV-006	STATIC_REVIEW	PUBLIC_SUMMARY_ONLY	60-Verification_Evidence/Historical_Observations.md	2026-12-02	AI-001	Private report inspected; no Claude proof
+Evidence_ID	Class	Visibility	Public_Reference	Date	Attribution	Limits	Source_Project_ID	Source_Project_Name	Project_Visibility	Experience_Source
+EV-001	LOCAL_EXECUTED	PUBLIC_REPLAYABLE	60-Verification_Evidence/EV-001_Local_Probe.json	2026-12-02	AI-001	Actual exit/output, public code; startup stderr summarized	SRC-002	AEKB	PUBLIC	OPENAI
+EV-002	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	UNKNOWN	AI-002 context; individual actors UNKNOWN	Sanitized summary; no raw source	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+EV-003	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-11-30	AI-002 and human (reported)	No raw HTTP or public replay	SRC-001	PROJECT-001	PRIVATE	OPENAI
+EV-004	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-12-02	AI-002 (reported)	Preflight only	SRC-001	PROJECT-001	PRIVATE	OPENAI
+EV-005	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-11-28;2026-11-30	AI-001;AI-003 (reported)	No public historical replay	SRC-001	PROJECT-001	PRIVATE	OPENAI
+EV-006	STATIC_REVIEW	PUBLIC_SUMMARY_ONLY	60-Verification_Evidence/Historical_Observations.md	2026-12-02	AI-001	Private report inspected; no Claude proof	SRC-001	PROJECT-001	PRIVATE	OPENAI
+EV-007	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Scheduled_Workflow_Observations.md	2026-11-27	AI-002 (reported)	Conflicting probe outcomes; no raw traces	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+EV-008	STATIC_REVIEW	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Scheduled_Workflow_Observations.md	2026-12-02	AI-001 current review; AI-004 design and AI-002 review reported	Design approval only; no operational acceptance	SRC-003	Personal AI Assistant <project>	PRIVATE	BOTH
+EV-009	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Scheduled_Workflow_Observations.md	2026-12-01;2026-12-02	AI-002 (reported)	Nonterminal runs; cause not independently established	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+EV-010	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Scheduled_Workflow_Observations.md	2026-11-27	AI-004 (reported)	No raw trace or independent confirmation	SRC-003	Personal AI Assistant <project>	PRIVATE	ANTHROPIC
