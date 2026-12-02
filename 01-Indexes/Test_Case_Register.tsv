@@ -17,3 +17,6 @@ TC-015	1	Attachment custody across connectors	Synthetic binary, length and diges
 TC-016	1	Scheduler termination and observer	Synthetic markers and artifact gaps	Historical mapping	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
 TC-017	1	Gap-free resume and deduplication	Two folders, overlapping source IDs, late item	NOT_TESTED	SRC-003	Personal AI Assistant <project>	PRIVATE	BOTH
 TC-018	1	Scoped write-back and delivery	Synthetic approval batch and independent channels	NOT_TESTED	SRC-003	Personal AI Assistant <project>	PRIVATE	UNKNOWN
+TC-019	1	Retained intake and version identity	Synthetic duplicate, revision and interrupted copy	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-020	1	Multi-agent scope and conflict handoff	Isolated identities, denied write and conflicting conclusions	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-021	1	Authority-separated projections and approvals	Synthetic source, proposal, approval and fresh read	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
