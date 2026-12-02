@@ -20,3 +20,7 @@ TC-018	1	Scoped write-back and delivery	Synthetic approval batch and independent
 TC-019	1	Retained intake and version identity	Synthetic duplicate, revision and interrupted copy	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
 TC-020	1	Multi-agent scope and conflict handoff	Isolated identities, denied write and conflicting conclusions	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
 TC-021	1	Authority-separated projections and approvals	Synthetic source, proposal, approval and fresh read	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-022	1	Owned database and regression portability	Fresh native synthetic database; original assertions	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-023	1	Timeout versus independently observed termination	Owned disposable process and separate observation	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-024	1	Versioned read-only tool contract	Synthetic independent contract and incompatible mutations	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-025	1	Hosted session retry and logout-pending protection	Generated script and intercepted browser cases	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI

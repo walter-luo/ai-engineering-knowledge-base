@@ -11,3 +11,6 @@ ISSUE-009	Scheduled completion without business completion	OPEN	RUN-019;RUN-020	
 ISSUE-010	Discovery-only task and unverified write parity	OPEN	RUN-016;RUN-018	Use actual isolated action and readback by mode	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
 ISSUE-011	Deferred write-back and row update not qualified	OPEN	TC-013;TC-018	Track pending work; test authorization and readback	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
 ISSUE-012	Observer cannot recover nonterminal workflow	OPEN	EV-009	Evaluate explicit recovery and concurrency controls	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+ISSUE-013	Runner shutdown timeout versus actual termination	REPORTED_MITIGATED	RUN-024;RUN-025	Preserve exit; independently observe terminal state; requalify wait	SRC-004	CFO AI <project>	PRIVATE	UNKNOWN
+ISSUE-014	Legacy exact-count contract mismatch	HISTORICAL_DISPOSITION	RUN-026;RUN-027	Retain failure; version current contract and check legacy behavior	SRC-004	CFO AI <project>	PRIVATE	UNKNOWN
+ISSUE-015	Hosted retry disabled by local credential gate	REPORTED_FIXED	RUN-028;RUN-029;RUN-030;RUN-031	Adapter-specific correction; intercepted browser only; actual hosted acceptance pending	SRC-004	CFO AI <project>	PRIVATE	UNKNOWN
