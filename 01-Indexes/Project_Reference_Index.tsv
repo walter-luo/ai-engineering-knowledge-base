@@ -2,3 +2,4 @@ Source_ID	Public_Alias	Relationship	Records	Visibility	Source_Project_Name	Proje
 SRC-001	PROJECT-001	Historical lessons	EV-002;EV-003;EV-004;EV-005;EV-006	Original locators withheld	PROJECT-001	PRIVATE	OPENAI
 SRC-002	AEKB	Original foundation and public test	TC-001;RUN-001;EV-001;CODE-001	Public synthetic code	AEKB	PUBLIC	OPENAI
 SRC-003	Personal AI Assistant <project>	Historical design and capability observations	EV-007;EV-008;EV-009;EV-010;ARCH-005;ARCH-006;ARCH-007	Original locators withheld	Personal AI Assistant <project>	PRIVATE	BOTH
+SRC-004	CFO AI <project>	Approved private design and new synthetic case definitions	EV-011;ARCH-008;ARCH-009;ARCH-010;TC-019;TC-020;TC-021	Original locators withheld	CFO AI <project>	PRIVATE	OPENAI
