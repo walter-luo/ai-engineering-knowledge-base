@@ -1,3 +1,3 @@
 Source_ID	Public_Alias	Relationship	Records	Visibility	Contributing_Project_Name
-SRC-001	Private engineering project (sanitized)	Historical lessons	EV-002;EV-003;EV-004;EV-005;EV-006	Original locators withheld	Document-centric AI engineering (public alias)
+SRC-001	Private engineering project (sanitized)	Historical lessons and bounded runtime proof	EV-002;EV-003;EV-004;EV-005;EV-006;EV-20261202-BRIDGE-01;EV-20261202-BRIDGE-02	Original locators withheld	Document-centric AI engineering (public alias)
 SRC-002	AEKB	Original foundation and public test	TC-001;RUN-001;EV-001;CODE-001	Public synthetic code	AEKB

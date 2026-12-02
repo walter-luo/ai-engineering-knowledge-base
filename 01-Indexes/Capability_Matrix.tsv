@@ -9,7 +9,7 @@ CAP-007	TECH-006	Local JSONL and digest	PASS_BOUNDED	LOCAL_EXECUTED	RUN-001	72 b
 CAP-008	TECH-009	POSIX no-follow	PASS_BOUNDED	LOCAL_EXECUTED	RUN-001	No complete sandbox claim
 CAP-009	TECH-010	POSIX-dependent host	BLOCKED	REPORTED_EXECUTION	RUN-008	No product dispatch
 CAP-010	TECH-009	Exact frozen toolchain	PARTIAL	REPORTED_EXECUTION	RUN-009	Version mismatches
-CAP-011	TECH-004;TECH-006	Drive-helper-Drive	PARTIAL	NATIVE_EXECUTED	RUN-20261202-BRIDGE-01	Native inbound and local transform PASS_BOUNDED; outbound reference BLOCKED; full E2E not qualified
+CAP-011	TECH-004;TECH-006	Drive-helper-Drive	PASS_BOUNDED	E2E_EXECUTED	RUN-20261202-BRIDGE-01;RUN-20261202-BRIDGE-03;RUN-20261202-BRIDGE-04	Previously blocked outbound now actual local-path file_uri upload and fresh native raw readback; 148-to-50-byte synthetic fixture; exact observed session only
 CAP-012	TECH-008	Git commit/readback	PASS_BOUNDED	REPORTED_EXECUTION	RUN-012	No concurrency guarantee
 CAP-013	TECH-003	Claude reproduction	NOT_TESTED	NOT_AVAILABLE	NONE	No confirmed run
 CAP-014	TECH-004;TECH-005	Native multi-file recovery	NOT_TESTED	NOT_AVAILABLE	NONE	No implied atomicity
