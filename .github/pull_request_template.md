@@ -3,6 +3,13 @@
 - [ ] No private data, identifiers, credentials or internal logs
 - [ ] Indexes updated and history preserved
 
+## Project provenance
+Source project ID(s) / actual non-sensitive base name(s) with private components pseudonymized / visibility:
+Experience_Source (OPENAI / ANTHROPIC / BOTH / UNKNOWN), supporting record IDs and uncertainty:
+Contributed_By (vendor / product / model or human):
+- [ ] No private identifying suffix or alias mapping
+- [ ] Provenance columns, references and aligned multi-source values checked
+
 ## AI attribution
 Platform, product and observed model:
 Designer / implementer / executor / reviewer / approver:

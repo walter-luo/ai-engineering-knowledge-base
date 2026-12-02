@@ -1,19 +1,19 @@
-Case_ID	Version	Title	Scope	Availability
-TC-001	1	Local byte fidelity and POSIX primitives	Synthetic JSONL / known digest / no-follow	Public executable
-TC-002	1	Folder creation and pagination	Synthetic root, two children, page size 1	Historical mapping
-TC-003	1	Native Sheet range lifecycle	3x3 grid, update B2, copy, restore	Historical mapping
-TC-004	1	Sheet parent-targeted create	Authorized parent, verify created ID/parent	Historical unsupported
-TC-005	1	Direct local XLSX import	Synthetic workbook, all tabs/types/values	Historical failed path
-TC-006	1	Typed cells	Text, blank, zero, Unicode and literal formula-like text	Historical mapping
-TC-007	1	Stored binary custody	Independently expected bytes and download/readback	Historical mapping
-TC-008	1	Executor qualification	Versions, OS facilities, limits, startup	Historical mismatch
-TC-009	1	Independent adversarial review	Positive suite plus independent negative cases	Historical mapping
-TC-010	1	Drive-helper-Drive end-to-end	Both exact machine-preserving directions	NOT_TESTED
-TC-011	1	Git commit/readback	Pinned base, intended delta, exact content	Historical mapping
-TC-012	1	Multi-file publication/recovery	Synthetic generations, injected failure, restore	NOT_TESTED natively
-TC-013	1	Scheduled structured append and update	Isolated row and distinct update	Historical mapping
-TC-014	1	File write parity across execution modes	Synthetic Docs and Markdown	Historical mapping
-TC-015	1	Attachment custody across connectors	Synthetic binary, length and digest	Historical mapping
-TC-016	1	Scheduler termination and observer	Synthetic markers and artifact gaps	Historical mapping
-TC-017	1	Gap-free resume and deduplication	Two folders, overlapping source IDs, late item	NOT_TESTED
-TC-018	1	Scoped write-back and delivery	Synthetic approval batch and independent channels	NOT_TESTED
+Case_ID	Version	Title	Scope	Availability	Source_Project_ID	Source_Project_Name	Project_Visibility	Experience_Source
+TC-001	1	Local byte fidelity and POSIX primitives	Synthetic JSONL / known digest / no-follow	Public executable	SRC-002	AEKB	PUBLIC	OPENAI
+TC-002	1	Folder creation and pagination	Synthetic root, two children, page size 1	Historical mapping	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TC-003	1	Native Sheet range lifecycle	3x3 grid, update B2, copy, restore	Historical mapping	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TC-004	1	Sheet parent-targeted create	Authorized parent, verify created ID/parent	Historical unsupported	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TC-005	1	Direct local XLSX import	Synthetic workbook, all tabs/types/values	Historical failed path	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TC-006	1	Typed cells	Text, blank, zero, Unicode and literal formula-like text	Historical mapping	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TC-007	1	Stored binary custody	Independently expected bytes and download/readback	Historical mapping	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TC-008	1	Executor qualification	Versions, OS facilities, limits, startup	Historical mismatch	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TC-009	1	Independent adversarial review	Positive suite plus independent negative cases	Historical mapping	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TC-010	1	Drive-helper-Drive end-to-end	Both exact machine-preserving directions	NOT_TESTED	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TC-011	1	Git commit/readback	Pinned base, intended delta, exact content	Historical mapping	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TC-012	1	Multi-file publication/recovery	Synthetic generations, injected failure, restore	NOT_TESTED natively	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TC-013	1	Scheduled structured append and update	Isolated row and distinct update	Historical mapping	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+TC-014	1	File write parity across execution modes	Synthetic Docs and Markdown	Historical mapping	SRC-003	Personal AI Assistant <project>	PRIVATE	BOTH
+TC-015	1	Attachment custody across connectors	Synthetic binary, length and digest	Historical mapping	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+TC-016	1	Scheduler termination and observer	Synthetic markers and artifact gaps	Historical mapping	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+TC-017	1	Gap-free resume and deduplication	Two folders, overlapping source IDs, late item	NOT_TESTED	SRC-003	Personal AI Assistant <project>	PRIVATE	BOTH
+TC-018	1	Scoped write-back and delivery	Synthetic approval batch and independent channels	NOT_TESTED	SRC-003	Personal AI Assistant <project>	PRIVATE	UNKNOWN

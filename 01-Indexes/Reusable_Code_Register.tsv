@@ -1,2 +1,2 @@
-Code_ID	Path	Case_ID	Run_ID	License	Limits
-CODE-001	45-Reusable_Code/python/byte_fidelity_probe.py	TC-001	RUN-001	Apache-2.0	Bounded local; no independent review
+Code_ID	Path	Case_ID	Run_ID	License	Limits	Source_Project_ID	Source_Project_Name	Project_Visibility	Experience_Source
+CODE-001	45-Reusable_Code/python/byte_fidelity_probe.py	TC-001	RUN-001	Apache-2.0	Bounded local; no independent review	SRC-002	AEKB	PUBLIC	OPENAI

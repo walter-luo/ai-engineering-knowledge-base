@@ -1,2 +1,4 @@
 # Cross-project references
 Private origins use generic aliases; original locators remain in owner custody. Publish only authorized sanitized reusable knowledge. Public evidence IDs are not substitutes for unavailable raw evidence. Cite accepted AEKB revision in a future engineering task; add new public-safe contributions by PR. No permanent project configuration or sync.
+
+The source index governs stable SRC IDs, safe names, visibility and aggregate experience origin. Retain the actual non-sensitive project/product base name even for private projects; replace confidential identifying components with fixed pseudonyms (e.g. `zOS Agent <project>`). Distinct deployments use distinct stable tokens. If the safe base name is unestablished, retain an opaque alias pending clarification. Keep all private mappings outside AEKB. Experience origin is not the current contributor.

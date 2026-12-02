@@ -1,21 +1,21 @@
-Technology_ID	Technology	Category	Assessment	Evidence_IDs	Scope_And_Limits
-TECH-001	ChatGPT	AI platform	PARTIAL	EV-001;EV-002;EV-003	Bounded local and reported connector capability
-TECH-002	Codex	AI development	REPORTED_ONLY	EV-004;EV-005	Regression reported; no attached cloud executor proved
-TECH-003	Claude / Claude Code	AI platform	REPORTED_ONLY	EV-010	Claude interactive Markdown reported; Claude Code remains untested
-TECH-004	Google Drive	Storage/API	PARTIAL	EV-002;EV-003	Folder, pagination, stored-byte custody reported; complete bridge unknown
-TECH-005	Google Sheets	Structured data	PARTIAL	EV-002;EV-003	Small range and typed cell observations only
-TECH-006	Python	Runtime	PARTIAL	EV-001;EV-004	Local byte processing; OS/version specific
-TECH-007	JSON/JSONL	Representation	PARTIAL	EV-001	Byte fidelity only; not full schema/canonicalization
-TECH-008	Git/GitHub	Version control	PARTIAL	EV-002	Commit/readback reported; concurrency/protection untested
-TECH-009	Linux/POSIX	Runtime	PARTIAL	EV-001;EV-004	Local no-follow; full isolation not proved
-TECH-010	Windows Python	Runtime	PARTIAL	EV-004	POSIX-dependent preflight blocked, portable logic not disqualified
-TECH-011	Node.js/JavaScript	Runtime	REPORTED_ONLY	EV-004	Versions reported; no compatibility benchmark
-TECH-012	SQLite	Database	NOT_TESTED	NONE	Candidate local relational storage
-TECH-013	PostgreSQL	Database	NOT_TESTED	NONE	Candidate relational server
-TECH-014	Supabase	Managed backend	NOT_TESTED	NONE	Candidate managed backend; evaluate RLS and operations
-TECH-015	MongoDB	Database	NOT_TESTED	NONE	Candidate document database
-TECH-016	Google Apps Script	Helper	NOT_TESTED	NONE	Conditional helper; no automatic trigger assumed
-TECH-017	MCP/connectors	Integration	PARTIAL	EV-002;EV-003	Specific historical paths, not protocol-wide guarantee
-TECH-018	SHA-256	Integrity	PARTIAL	EV-001	Known-vector and raw-byte equality; not trusted origin
-TECH-019	ChatGPT scheduled tasks	AI execution mode	PARTIAL	EV-007;EV-009	Reported append and premature termination; no E2E guarantee
-TECH-020	Google Docs	Native document storage	REPORTED_ONLY	EV-007	Interactive create/update reported; scheduled write not demonstrated
+Technology_ID	Technology	Category	Assessment	Evidence_IDs	Scope_And_Limits	Source_Project_ID	Source_Project_Name	Project_Visibility	Experience_Source
+TECH-001	ChatGPT	AI platform	PARTIAL	EV-001;EV-002;EV-003	Bounded local and reported connector capability	SRC-001;SRC-002	PROJECT-001;AEKB	PRIVATE;PUBLIC	OPENAI
+TECH-002	Codex	AI development	REPORTED_ONLY	EV-004;EV-005	Regression reported; no attached cloud executor proved	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TECH-003	Claude / Claude Code	AI platform	REPORTED_ONLY	EV-010	Claude interactive Markdown reported; Claude Code remains untested	SRC-003	Personal AI Assistant <project>	PRIVATE	ANTHROPIC
+TECH-004	Google Drive	Storage/API	PARTIAL	EV-002;EV-003	Folder, pagination, stored-byte custody reported; complete bridge unknown	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TECH-005	Google Sheets	Structured data	PARTIAL	EV-002;EV-003	Small range and typed cell observations only	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TECH-006	Python	Runtime	PARTIAL	EV-001;EV-004	Local byte processing; OS/version specific	SRC-001;SRC-002	PROJECT-001;AEKB	PRIVATE;PUBLIC	OPENAI
+TECH-007	JSON/JSONL	Representation	PARTIAL	EV-001	Byte fidelity only; not full schema/canonicalization	SRC-002	AEKB	PUBLIC	OPENAI
+TECH-008	Git/GitHub	Version control	PARTIAL	EV-002	Commit/readback reported; concurrency/protection untested	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+TECH-009	Linux/POSIX	Runtime	PARTIAL	EV-001;EV-004	Local no-follow; full isolation not proved	SRC-001;SRC-002	PROJECT-001;AEKB	PRIVATE;PUBLIC	OPENAI
+TECH-010	Windows Python	Runtime	PARTIAL	EV-004	POSIX-dependent preflight blocked, portable logic not disqualified	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TECH-011	Node.js/JavaScript	Runtime	REPORTED_ONLY	EV-004	Versions reported; no compatibility benchmark	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TECH-012	SQLite	Database	NOT_TESTED	NONE	Candidate local relational storage	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN
+TECH-013	PostgreSQL	Database	NOT_TESTED	NONE	Candidate relational server	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN
+TECH-014	Supabase	Managed backend	NOT_TESTED	NONE	Candidate managed backend; evaluate RLS and operations	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN
+TECH-015	MongoDB	Database	NOT_TESTED	NONE	Candidate document database	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN
+TECH-016	Google Apps Script	Helper	NOT_TESTED	NONE	Conditional helper; no automatic trigger assumed	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN
+TECH-017	MCP/connectors	Integration	PARTIAL	EV-002;EV-003	Specific historical paths, not protocol-wide guarantee	SRC-001	PROJECT-001	PRIVATE	OPENAI
+TECH-018	SHA-256	Integrity	PARTIAL	EV-001	Known-vector and raw-byte equality; not trusted origin	SRC-002	AEKB	PUBLIC	OPENAI
+TECH-019	ChatGPT scheduled tasks	AI execution mode	PARTIAL	EV-007;EV-009	Reported append and premature termination; no E2E guarantee	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+TECH-020	Google Docs	Native document storage	REPORTED_ONLY	EV-007	Interactive create/update reported; scheduled write not demonstrated	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI

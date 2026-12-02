@@ -1,13 +1,13 @@
-Issue_ID	Title	Status	Reference	Mitigation
-ISSUE-001	Missing POSIX on Windows	BLOCKED	RUN-008	Qualify Linux or separately design portable controls
-ISSUE-002	Frozen versions mismatch	OPEN	RUN-009	Pin and check versions before dispatch
-ISSUE-003	Direct parent create unsupported	OPEN	RUN-004	Test actual alternative separately
-ISSUE-004	Local XLSX import arguments fail	OPEN	RUN-005	Qualify supported file reference path
-ISSUE-005	Full machine transfer unknown	OPEN	TC-010	Prove both directions
-ISSUE-006	AI attribution by filename	OPEN_POLICY	EV-006	Require declared role and evidence
-ISSUE-007	Regression gaps	OPEN_POLICY	RUN-011	Independent negative cases
-ISSUE-008	Startup warning	OPEN	RUN-001	Capture stderr and assess qualification
-ISSUE-009	Scheduled completion without business completion	OPEN	RUN-019;RUN-020	Durable phase evidence; qualify actual recovery
-ISSUE-010	Discovery-only task and unverified write parity	OPEN	RUN-016;RUN-018	Use actual isolated action and readback by mode
-ISSUE-011	Deferred write-back and row update not qualified	OPEN	TC-013;TC-018	Track pending work; test authorization and readback
-ISSUE-012	Observer cannot recover nonterminal workflow	OPEN	EV-009	Evaluate explicit recovery and concurrency controls
+Issue_ID	Title	Status	Reference	Mitigation	Source_Project_ID	Source_Project_Name	Project_Visibility	Experience_Source
+ISSUE-001	Missing POSIX on Windows	BLOCKED	RUN-008	Qualify Linux or separately design portable controls	SRC-001	PROJECT-001	PRIVATE	OPENAI
+ISSUE-002	Frozen versions mismatch	OPEN	RUN-009	Pin and check versions before dispatch	SRC-001	PROJECT-001	PRIVATE	OPENAI
+ISSUE-003	Direct parent create unsupported	OPEN	RUN-004	Test actual alternative separately	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+ISSUE-004	Local XLSX import arguments fail	OPEN	RUN-005	Qualify supported file reference path	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+ISSUE-005	Full machine transfer unknown	OPEN	TC-010	Prove both directions	SRC-001	PROJECT-001	PRIVATE	UNKNOWN
+ISSUE-006	AI attribution by filename	OPEN_POLICY	EV-006	Require declared role and evidence	SRC-001	PROJECT-001	PRIVATE	OPENAI
+ISSUE-007	Regression gaps	OPEN_POLICY	RUN-011	Independent negative cases	SRC-001	PROJECT-001	PRIVATE	OPENAI
+ISSUE-008	Startup warning	OPEN	RUN-001	Capture stderr and assess qualification	SRC-002	AEKB	PUBLIC	OPENAI
+ISSUE-009	Scheduled completion without business completion	OPEN	RUN-019;RUN-020	Durable phase evidence; qualify actual recovery	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+ISSUE-010	Discovery-only task and unverified write parity	OPEN	RUN-016;RUN-018	Use actual isolated action and readback by mode	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+ISSUE-011	Deferred write-back and row update not qualified	OPEN	TC-013;TC-018	Track pending work; test authorization and readback	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
+ISSUE-012	Observer cannot recover nonterminal workflow	OPEN	EV-009	Evaluate explicit recovery and concurrency controls	SRC-003	Personal AI Assistant <project>	PRIVATE	OPENAI
