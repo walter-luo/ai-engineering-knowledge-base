@@ -25,3 +25,5 @@ First contribution: OpenAI ChatGPT; one newly executed public synthetic probe an
 Scheduled-workflow contribution: [patterns](20-Architecture/Scheduled_Workflow_Patterns.md), [qualification cases](50-Testing/Test_Cases/Scheduled_Workflow_Cases.md), [historical observations](60-Verification_Evidence/Scheduled_Workflow_Observations.md), and [lessons](80-Lessons_Learned/Scheduled_Workflow_Lessons.md). Historical Claude observations are reported, not independently confirmed.
 
 Record specification v1.1 requires project provenance and experience-origin fields. [Source projects](01-Indexes/Project_Reference_Index.tsv) retain actual non-sensitive base names with stable pseudonyms for private identifying components. OPENAI / ANTHROPIC / BOTH / UNKNOWN describes underlying engineering experience independently of contribution authorship and evidence class.
+
+Project-level engineering knowledge: [standard template](Project_Knowledge_Template/README.md). Local project repositories preserve decisions and test history; AEKB contains authorized reusable cross-project knowledge. See record specification v1.2.
