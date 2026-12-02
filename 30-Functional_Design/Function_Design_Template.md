@@ -1,0 +1,2 @@
+# Functional design template
+Function ID, objective, actors, scope/authorization, preconditions, input/provenance, normal and alternate flows, error/stop, output/authority, actual effects, idempotency, recovery, nonfunctional requirements and acceptance cases. Separate advisory output from persistent effect. Example: resolve authorized file; independently obtain expected identity; acquire exact bytes; compare; transform; return candidate; persist only under separate permission and actual readback. Unknown dependency blocks affected outcome. Template only.

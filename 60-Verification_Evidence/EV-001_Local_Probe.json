@@ -1,0 +1,49 @@
+{
+  "evidence_id": "EV-001",
+  "run_id": "RUN-001",
+  "case_id": "TC-001",
+  "case_version": "1",
+  "date": "2026-12-02",
+  "platform": "OpenAI ChatGPT",
+  "model": "GPT-6.2",
+  "roles": {
+    "designed_by": "AI-001",
+    "implemented_by": "AI-001",
+    "executed_by": "AI-001",
+    "reviewed_by": "SELF_REVIEW",
+    "approved_by": "UNKNOWN"
+  },
+  "command": "python 45-Reusable_Code/python/byte_fidelity_probe.py (same bytes run in temporary file via sys.executable)",
+  "script_sha256": "f8738ffe34dcdf55424f46599b701c8203d536f9bce0e6f535a5d09dea0b352f",
+  "exit_code": 0,
+  "stdout": {
+    "byte_count": 72,
+    "byte_fidelity": "PASS_BOUNDED",
+    "case_id": "TC-001",
+    "flags": {
+      "O_DIRECTORY": true,
+      "O_NOFOLLOW": true,
+      "getuid": true
+    },
+    "modules": {
+      "fcntl": true,
+      "resource": true
+    },
+    "nofollow": "PASS_BOUNDED",
+    "os": "Linux",
+    "python": "3.13.5",
+    "records": 2,
+    "sha256": "860da634e5a8484953bfa97df97addbdf1d0330470536b6517378150def06dbb",
+    "unicode": "15.1.0"
+  },
+  "stderr_observed": true,
+  "stderr_summary": "Platform-preloaded spreadsheet component startup warning and traceback. Internal paths omitted; process exited 0.",
+  "class": "LOCAL_EXECUTED",
+  "visibility": "PUBLIC_REPLAYABLE",
+  "limits": [
+    "No independent rerun or reviewer",
+    "No complete process isolation/resource-limit test",
+    "No native connector or E2E proof",
+    "Expected/actual digest use same helper; known vector and byte equality provide bounded checks"
+  ]
+}

@@ -1,0 +1,13 @@
+Run_ID	Mapped_Case_ID	Date	Platform_Actor_ID	Model	Designed_By	Implemented_By	Executed_By	Reviewed_By	Approved_By	Environment	Result	Evidence_Class	Evidence_ID	Limitations
+RUN-001	TC-001	2026-12-02	AI-001	GPT-6.2	AI-001	AI-001	AI-001	SELF_REVIEW	UNKNOWN	Linux Python 3.13.5 / Unicode 15.1.0	PASS_BOUNDED	LOCAL_EXECUTED	EV-001	New public replay; 72 bytes; startup warning
+RUN-002	TC-002	UNKNOWN	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	Historical Drive connector	PASS_BOUNDED	REPORTED_EXECUTION	EV-002	Two children, page size 1
+RUN-003	TC-003	UNKNOWN	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	Historical Sheets connector	PASS_BOUNDED	REPORTED_EXECUTION	EV-002	Nine cells only; no full workbook
+RUN-004	TC-004	UNKNOWN	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	Historical OAuth connector	UNSUPPORTED	REPORTED_EXECUTION	EV-002	Direct parent create; alternative create/move reported
+RUN-005	TC-005	UNKNOWN	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	Historical workspace-path import	FAIL	REPORTED_EXECUTION	EV-002	Invalid action args; other paths untested
+RUN-006	TC-006	2026-11-30	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	AI-002 (reported reads); human supplied write evidence	UNKNOWN	UNKNOWN	Historical native CellData	PASS_BOUNDED	REPORTED_EXECUTION	EV-003	20 cells; no full workbook or fresh version proof
+RUN-007	TC-007	2026-11-30	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	AI-002 (reported)	UNKNOWN	UNKNOWN	Historical stored response texts	PASS_BOUNDED	REPORTED_EXECUTION	EV-003	Three stored files; not original HTTP or helper bridge
+RUN-008	TC-008	2026-12-02	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	AI-002 (reported Work session)	UNKNOWN	UNKNOWN	Windows Python 3.12.10 / Node 26.13.1	BLOCKED	REPORTED_EXECUTION	EV-004	Missing POSIX; zero product tests
+RUN-009	TC-008	2026-12-02	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	AI-002 (reported)	UNKNOWN	UNKNOWN	Linux Python 3.13.5 / Node 22.16.0	PARTIAL	REPORTED_EXECUTION	EV-004	Pinned versions differ; startup warning
+RUN-010	TC-009	2026-11-30	AI-003	UNKNOWN	UNKNOWN	UNKNOWN	AI-003 (reported Codex)	UNKNOWN	UNKNOWN	Historical local candidate regression	PASS_BOUNDED	REPORTED_EXECUTION	EV-005	18/18 reported, not public replay
+RUN-011	TC-009	2026-11-28	AI-001	GPT-6.2 (report declaration)	UNKNOWN	UNKNOWN	AI-001 (reported)	AI-001 (non-author review, reported)	UNKNOWN	Historical local synthetic Python	FAIL	REPORTED_EXECUTION	EV-005	152/152 author suite; 4/19 adversarial expected outcomes, 15 unmet
+RUN-012	TC-011	2026-11-26	AI-002	UNKNOWN	UNKNOWN	UNKNOWN	AI-002 (reported)	UNKNOWN	UNKNOWN	Historical GitHub connector	PASS_BOUNDED	REPORTED_EXECUTION	EV-002	Three generic files; no protection guarantee

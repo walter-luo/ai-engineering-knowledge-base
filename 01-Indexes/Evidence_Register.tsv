@@ -1,0 +1,7 @@
+Evidence_ID	Class	Visibility	Public_Reference	Date	Attribution	Limits
+EV-001	LOCAL_EXECUTED	PUBLIC_REPLAYABLE	60-Verification_Evidence/EV-001_Local_Probe.json	2026-12-02	AI-001	Actual exit/output, public code; startup stderr summarized
+EV-002	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	UNKNOWN	AI-002 context; individual actors UNKNOWN	Sanitized summary; no raw source
+EV-003	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-11-30	AI-002 and human (reported)	No raw HTTP or public replay
+EV-004	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-12-02	AI-002 (reported)	Preflight only
+EV-005	REPORTED_EXECUTION	PRIVATE_SOURCE_WITHHELD	60-Verification_Evidence/Historical_Observations.md	2026-11-28;2026-11-30	AI-001;AI-003 (reported)	No public historical replay
+EV-006	STATIC_REVIEW	PUBLIC_SUMMARY_ONLY	60-Verification_Evidence/Historical_Observations.md	2026-12-02	AI-001	Private report inspected; no Claude proof

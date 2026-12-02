@@ -1,0 +1,2 @@
+Code_ID	Path	Case_ID	Run_ID	License	Limits
+CODE-001	45-Reusable_Code/python/byte_fidelity_probe.py	TC-001	RUN-001	Apache-2.0	Bounded local; no independent review
