@@ -1,0 +1,6 @@
+# On-demand engineering workflow
+Use this prompt only when beginning an engineering task. No project instruction changes required.
+
+> Consult https://github.com/walter-luo/ai-engineering-knowledge-base for this task only. Read governance and applicable indexes at an exact revision. Compare architecture, technologies, designs, code, cases and evidence to our requirements. Cite record IDs and revision, reuse relevant findings, and identify mismatches. After authorized work, contribute public-safe findings with actual AI roles, environment, successful/failed cases, evidence and limitations on a separate branch/fork and PR. Never expose private data, change project instructions, auto-merge or deploy.
+
+Stages: requirements, architecture/technology, functional design, detailed design, development, tests, review, deployment qualification, maintenance. Record reused/adapted/rejected alternatives and why. Prefer a finite decisive test before large implementation.

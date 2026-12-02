@@ -1,0 +1,13 @@
+Case_ID	Version	Title	Scope	Availability
+TC-001	1	Local byte fidelity and POSIX primitives	Synthetic JSONL / known digest / no-follow	Public executable
+TC-002	1	Folder creation and pagination	Synthetic root, two children, page size 1	Historical mapping
+TC-003	1	Native Sheet range lifecycle	3x3 grid, update B2, copy, restore	Historical mapping
+TC-004	1	Sheet parent-targeted create	Authorized parent, verify created ID/parent	Historical unsupported
+TC-005	1	Direct local XLSX import	Synthetic workbook, all tabs/types/values	Historical failed path
+TC-006	1	Typed cells	Text, blank, zero, Unicode and literal formula-like text	Historical mapping
+TC-007	1	Stored binary custody	Independently expected bytes and download/readback	Historical mapping
+TC-008	1	Executor qualification	Versions, OS facilities, limits, startup	Historical mismatch
+TC-009	1	Independent adversarial review	Positive suite plus independent negative cases	Historical mapping
+TC-010	1	Drive-helper-Drive end-to-end	Both exact machine-preserving directions	NOT_TESTED
+TC-011	1	Git commit/readback	Pinned base, intended delta, exact content	Historical mapping
+TC-012	1	Multi-file publication/recovery	Synthetic generations, injected failure, restore	NOT_TESTED natively

@@ -1,0 +1,3 @@
+Source_ID	Public_Alias	Relationship	Records	Visibility
+SRC-001	Private engineering project (sanitized)	Historical lessons	EV-002;EV-003;EV-004;EV-005;EV-006	Original locators withheld
+SRC-002	AEKB	Original foundation and public test	TC-001;RUN-001;EV-001;CODE-001	Public synthetic code

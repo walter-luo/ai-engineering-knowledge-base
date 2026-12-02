@@ -1,0 +1,15 @@
+Capability_ID	Technology_IDs	Operation	Result	Evidence_Class	Run_IDs	Limits
+CAP-001	TECH-004	Folders / pagination	PASS_BOUNDED	REPORTED_EXECUTION	RUN-002	Two children
+CAP-002	TECH-005	Nine-cell update/copy/restore	PASS_BOUNDED	REPORTED_EXECUTION	RUN-003	No whole workbook
+CAP-003	TECH-005	Direct parent create	UNSUPPORTED	REPORTED_EXECUTION	RUN-004	Observed OAuth
+CAP-004	TECH-005	Direct local XLSX import	FAIL	REPORTED_EXECUTION	RUN-005	Attempted argument path
+CAP-005	TECH-005	Typed cell readback	PASS_BOUNDED	REPORTED_EXECUTION	RUN-006	20 cells
+CAP-006	TECH-004	Stored file download/readback	PASS_BOUNDED	REPORTED_EXECUTION	RUN-007	Stored response texts
+CAP-007	TECH-006	Local JSONL and digest	PASS_BOUNDED	LOCAL_EXECUTED	RUN-001	72 bytes / two rows
+CAP-008	TECH-009	POSIX no-follow	PASS_BOUNDED	LOCAL_EXECUTED	RUN-001	No complete sandbox claim
+CAP-009	TECH-010	POSIX-dependent host	BLOCKED	REPORTED_EXECUTION	RUN-008	No product dispatch
+CAP-010	TECH-009	Exact frozen toolchain	PARTIAL	REPORTED_EXECUTION	RUN-009	Version mismatches
+CAP-011	TECH-004;TECH-006	Drive-helper-Drive	NOT_TESTED	NOT_AVAILABLE	NONE	Actual both directions required
+CAP-012	TECH-008	Git commit/readback	PASS_BOUNDED	REPORTED_EXECUTION	RUN-012	No concurrency guarantee
+CAP-013	TECH-003	Claude reproduction	NOT_TESTED	NOT_AVAILABLE	NONE	No confirmed run
+CAP-014	TECH-004;TECH-005	Native multi-file recovery	NOT_TESTED	NOT_AVAILABLE	NONE	No implied atomicity

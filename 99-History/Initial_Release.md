@@ -1,0 +1,2 @@
+# V1.0 foundation submission
+2026-12-02: OpenAI ChatGPT GPT-6.2 initial public contribution. Two AI platform families, on-demand engineering use. One actual public replayable local probe, bounded historical summaries, technology/architecture records and reusable cases. No confirmed Claude runs, database benchmarks, native full transfer, product acceptance or project instruction changes. Apache-2.0 license preserved. Candidate pending maintainer PR review.

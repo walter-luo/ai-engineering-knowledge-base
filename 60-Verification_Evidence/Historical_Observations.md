@@ -1,0 +1,17 @@
+# Historical engineering observations
+Reviewed for public contribution 2026-12-02. Newly written sanitized summaries of archived engineering reports; not copied private logs, fresh execution or public raw proof. Original source references remain private. Case IDs map objectives, not historical case version. Unknown actor/date stays UNKNOWN.
+
+## EV-002: Native connector and basic engineering operations
+Reports describe newly created unshared synthetic root and two children, parent metadata checks, one-child-per-page listing to completion, native blank Sheet create then move with verified identity, nine-cell range update, B2-only modification, copied range and bounded restore with original ID unchanged. Direct parent-targeted create was unsupported on the observed OAuth path; direct local XLSX import failed with invalid action arguments. Three generic GitHub files were reportedly committed and read back. Historical local PDF text and CSV checks did not prove native PDF or full workbook import. Exact dates and individual actors for early native operations unknown; report context ChatGPT. No full ACL, concurrency, whole-workbook or cross-file recovery proof.
+
+## EV-003: Typed cells and stored file custody
+2026-11-30 report records 20 synthetic cells: 18 strings, one format-only blank, one numeric zero. Text/numeric zero, leading zero, literal formula-like text, empty encoding, Unicode normalization and supplementary characters were distinguished. Human-supplied write and GET responses and reported independent Project connector reads matched 20/20 physical and logical observations; five comparisons per cell in the human-provided responses also matched. No executable formulas. No independently observed fresh provider version before/after, full workbook or original HTTP entity-byte guarantee. Three stored response/summary files were reportedly downloaded and matched byte-for-byte; custody of stored response texts is not a verified Drive-helper-Drive machine bridge.
+
+## EV-004: Environment mismatch
+2026-12-02 reported Windows preflight: Python 3.12.10, Unicode 15.0.0, Node 26.13.1; resource import failed exit 1; O_DIRECTORY, O_NOFOLLOW, getuid absent; WSL reported not installed; no attached qualified cloud executor. Separate archived Linux probe reported Python 3.13.5, Unicode 15.1.0, Node 22.16.0, POSIX facilities and startup warning. Frozen harness required Linux Python 3.12.14, Unicode 15.0.0, Node 24.22.3. Zero product cases launched. Specific host/versions only, not general Windows or Codex verdict.
+
+## EV-005: Regression versus adversarial evidence
+2026-11-30 report records 18/18 local Codex regressions; full suite not independently rerun in source review. Separate 2026-11-28 report explicitly identifies ChatGPT GPT-6.2 as non-author reviewer: seven documented commands reportedly passed 152/152 checks, yet 19 additional adversarial probes met only four expectations and failed 15. Adoption rejected at that evidence boundary. Generic integrity gaps include self-consistent digests without independent trust, inventory inconsistency, duplicate identities, provenance and recovery. No production defect established. Prior code/logs not released here.
+
+## EV-006: Attribution integrity
+The non-author review explicitly said that a filename containing Claude was kept for workflow compatibility, not authorship. Reported author: ChatGPT GPT-6.2. No confirmed Claude execution/review/access included here.
