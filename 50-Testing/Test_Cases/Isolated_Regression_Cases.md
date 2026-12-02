@@ -1,0 +1,15 @@
+# Qualification cases (version 1)
+
+These are newly defined generic cases. Mappings to earlier observations are by objective; the historical work did not execute these exact definitions. Use only authorized synthetic fixtures.
+
+## TC-022 — Owned database and regression portability
+Objective: preserve original assertions and ensure isolated native execution. Prerequisites: authorized native binaries, pinned dependencies, writable new root, reviewed fixture binding. Fixtures: synthetic schema and data, retained baseline inventory, test-only roles. Steps: fingerprint baseline; initialize fresh owned instance and clone; apply ordered migrations; exercise original cases, denial and concurrency; record case IDs/outputs/exit; compare original sources; verify shutdown and credential cleanup. Expected: bounded passing checks, explicit pending cases, no original changes. Stop on unknown ownership, permission denial, real data, unexpected migration or unconfirmed teardown.
+
+## TC-023 — Timeout versus independently observed termination
+Objective: distinguish runner status from process outcome. Prerequisites: owned disposable test process and independent observer. Fixture: process whose shutdown exceeds the first observation window. Steps: initiate stop; capture runner exit and timestamps; observe actual process/listener independently; retain both outcomes; test corrected bounded wait separately. Expected: timeout preserved as failure, later stop recorded as separate observation, no orphan adoption. Stop if process ownership or termination is uncertain.
+
+## TC-024 — Versioned read-only tool contract
+Objective: qualify explicit tool inventory, schemas, annotations, metadata and legacy behavior separately. Prerequisites: isolated synthetic service, reviewed independent expected contract. Fixtures: legacy inventory, current inventory and incompatible mutations. Steps: capture legacy-count result; test current identity/schema/metadata and retained legacy behavior; exercise unknown/write requests and mutations; record exits and exact contract revision. Expected: incompatible variants rejected; approved current contract passes; historic count failure preserved, not waived silently. Stop if real credential or write authority is encountered.
+
+## TC-025 — Hosted session retry and logout-pending protection
+Objective: distinguish local credential-import gate from hosted authenticated retry without permitting unauthorized reads. Prerequisites: isolated synthetic generated page and browser; intercepted transport. Fixtures: initial 401, transient session/profile 503, repeated unauthorized requests, pending logout. Steps: reproduce retry failure on original script; run fix and original logout tests; exercise desktop and mobile viewport scenarios; record harness failures separately; verify no unauthorized read. Expected: retry recovers only authorized session, pending logout remains locked, failures preserved; viewport emulation is not physical device or real provider acceptance. Stop on real identity/network data or uncertain session revocation.
