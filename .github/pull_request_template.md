@@ -15,3 +15,10 @@ Evidence class, public replay limits, failures and blockers:
 
 ## Readback
 Base/head, exact contents checked, unresolved issues:
+
+
+## Contributing project
+Contributing_Project_Name (approved public name or public alias):
+Source_ID:
+Contribution_ID:
+Affected knowledge record IDs:

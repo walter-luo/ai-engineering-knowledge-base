@@ -3,7 +3,7 @@ ISSUE-001	Missing POSIX on Windows	BLOCKED	RUN-008	Qualify Linux or separately d
 ISSUE-002	Frozen versions mismatch	OPEN	RUN-009	Pin and check versions before dispatch
 ISSUE-003	Direct parent create unsupported	OPEN	RUN-004	Test actual alternative separately
 ISSUE-004	Local XLSX import arguments fail	OPEN	RUN-005	Qualify supported file reference path
-ISSUE-005	Full machine transfer unknown	OPEN	TC-010	Prove both directions
+ISSUE-005	Generated Python output to connector file reference unresolved	OPEN	TC-010;RUN-20261202-BRIDGE-01	Inbound actual bytes now observed; prove supported output registration/upload and fresh native readback
 ISSUE-006	AI attribution by filename	OPEN_POLICY	EV-006	Require declared role and evidence
 ISSUE-007	Regression gaps	OPEN_POLICY	RUN-011	Independent negative cases
 ISSUE-008	Startup warning	OPEN	RUN-001	Capture stderr and assess qualification
