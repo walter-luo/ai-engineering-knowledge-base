@@ -18,6 +18,6 @@ Use AEKB on demand during engineering work only; no permanent project-instructio
 | Testing and capability | [Cases](01-Indexes/Test_Case_Register.tsv), [runs](01-Indexes/Test_Run_Register.tsv), [capabilities](01-Indexes/Capability_Matrix.tsv) |
 | Evidence and AI attribution | [Evidence](01-Indexes/Evidence_Register.tsv), [contributors](01-Indexes/AI_Contributor_Register.tsv) |
 | Deployment and lessons | [Checklist](70-Deployment/Qualification_Checklist.md), [issues](01-Indexes/Known_Issue_Register.tsv), [lessons](80-Lessons_Learned/Initial_Lessons.md) |
-| Cross-project reuse | [References](01-Indexes/Project_Reference_Index.tsv), [contributing](CONTRIBUTING.md) |
+| Cross-project reuse | [References](01-Indexes/Project_Reference_Index.tsv), [knowledge contributions by project](01-Indexes/Knowledge_Contribution_Register.tsv), [contributing](CONTRIBUTING.md) |
 
 First contribution: OpenAI ChatGPT; one newly executed public synthetic probe and bounded historical summaries. Historical private evidence is not publicly replayable proof. No confirmed Claude execution yet. Database options are candidates, not tested benchmarks. Contributions by OpenAI and Claude are equally welcome; submit branches/forks and PRs. Public reading does not grant write access. Preserve contrary results and distinguish contributor roles and evidence levels. No private data, links, credentials, or logs.
