@@ -1,0 +1,5 @@
+# Plan-bound writer validation contribution
+
+Contributed_By: OpenAI ChatGPT GPT-6.2. Base: a8251aabaa72189d6a7cfc1eceb5e1e9d850ca3a. Source: SRC-005, zOS Agent <project>, PRIVATE. Experience origin BOTH (separate historical reports for OpenAI and Anthropic); run-level attribution is preserved. Unknown model versions stay UNKNOWN. Current contributor did not execute TC-022 or rerun historical tests.
+
+Reuse ARCH-002, ARCH-010, TECH-005, TECH-006, TC-003, TC-006 and TC-009; add TC-022, EV-012, RUN-022, RUN-023, ISSUE-013 and SRC-005. No changes to existing IDs or historical outcomes. New synthetic test definition and original generic summary only. Private name component replaced with fixed pseudonym; no confidential mapping, private links, business or personal records, credentials, proprietary code or raw logs. Apache-2.0 distribution scope limited to authorized original generic prose and synthetic definitions. Maintainer review required. Actual submitted commit and readback to be recorded in PR; no self-referential SHA. No automatic merge, product deployment, project-instruction change or synchronization.
