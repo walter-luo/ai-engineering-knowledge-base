@@ -20,3 +20,4 @@ TC-018	1	Scoped write-back and delivery	Synthetic approval batch and independent
 TC-019	1	Retained intake and version identity	Synthetic duplicate, revision and interrupted copy	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
 TC-020	1	Multi-agent scope and conflict handoff	Isolated identities, denied write and conflicting conclusions	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
 TC-021	1	Authority-separated projections and approvals	Synthetic source, proposal, approval and fresh read	NOT_TESTED	SRC-004	CFO AI <project>	PRIVATE	OPENAI
+TC-022	1	Version-bound review admission rejects ambiguity	Synthetic review records; missing state, conflicting target, ambiguous verdict, stale revision	NOT_TESTED	SRC-005	TaxFinanceAI	PRIVATE	BOTH
